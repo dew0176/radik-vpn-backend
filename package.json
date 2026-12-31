@@ -1,0 +1,13 @@
+
+{
+  "name": "radik-vpn-backend",
+  "version": "1.0.0",
+  "description": "Серверная часть RADIK VPN",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
